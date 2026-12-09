@@ -1,0 +1,15 @@
+openapi: 3.2.0
+$self: https://pokemonapi.example.com/
+info: 
+  title: The RESTful Pokemon API Definition
+  description: |
+    A free, open and community-driven REST API for Pokémon data.
+  termsOfService: https://pokeapi.co/v2#fair-use-policy
+  contact:
+    name: PokeAPI Open Collective
+    url: https://pokeapi.co/
+    email: hello@pokeapi.opencollective.com
+  license: 
+    name: BSD 3-Clause "New" or "Revised" License
+    url: https://github.com/PokeAPI/pokeapi/blob/master/LICENSE.md
+  version: 2.9.0
