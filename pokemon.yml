@@ -13,3 +13,6 @@ info:
     name: BSD 3-Clause "New" or "Revised" License
     url: https://github.com/PokeAPI/pokeapi/blob/master/LICENSE.md
   version: 2.9.0
+url: https://pokeapi.co/api/v2/
+description: Production Server - API V2
+name: Production
